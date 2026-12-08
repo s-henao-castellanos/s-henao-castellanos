@@ -1,4 +1,4 @@
-* Physicist and MSc on physics from Uniandes, Bogotá, Colombia.
+* PhD student on physics from Uniandes, Colombia.
 * Principal research on astronomy and astrophysics.
 * Interests (unordered):
    * Programming languages.
